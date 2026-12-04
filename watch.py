@@ -144,7 +144,11 @@ def collect():
                 "datetime": e["eventDateTime"],
                 "auditorium": e.get("auditorium"),
                 "attrs": e.get("attributeIds") or [],
-                "booking": CINEMA_URL,
+                "booking": (
+                    "https://tickets.cinema-city.pl/order/"
+                    f"{e.get('presentationCode') or e['id']}"
+                    f"?lang=pl&x-cinema={CINEMA_ID}"
+                ),
                 "soldOut": bool(e.get("soldOut")),
             }
 
@@ -321,7 +325,7 @@ def render(new_events, gone_events):
 
                 if e["booking"]:
                     lines.append(
-                        f"  - [Repertuar i bilety w Sadybie]({e['booking']})"
+                        f"  - [Kup bilet]({e['booking']})"
                     )
 
             lines.append("")
