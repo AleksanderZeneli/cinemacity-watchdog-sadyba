@@ -12,7 +12,7 @@ import urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-SITE_ID = "10100"
+SITE_ID = "10103"
 BASE = f"https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/{SITE_ID}"
 LANG = "pl_PL"
 
