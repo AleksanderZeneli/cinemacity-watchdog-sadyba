@@ -1,6 +1,6 @@
 
 #!/usr/bin/env python3
-"""Monitorowanie seansów Diuny w IMAX 70 mm w Cinema City."""
+"""Monitorowanie seansów Diuny w IMAX Sadyba w Cinema City."""
 
 import argparse
 import json
@@ -12,9 +12,9 @@ import urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-SITE_ID = "10101"
-BASE = f"https://www.cinemacity.cz/cz/data-api-service/v1/quickbook/{SITE_ID}"
-LANG = "cs_CZ"
+SITE_ID = "10100"
+BASE = f"https://www.cinema-city.pl/pl/data-api-service/v1/quickbook/{SITE_ID}"
+LANG = "pl_PL"
 
 UA = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -22,13 +22,13 @@ UA = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 
-FILM_PATTERN = os.environ.get("FILM_PATTERN", "duna").lower()
+FILM_PATTERN = "diuna"
 AUDITORIUM_PATTERN = os.environ.get("AUDITORIUM_PATTERN", "imax").lower()
 HORIZON_DAYS = int(os.environ.get("HORIZON_DAYS", "180"))
-HINT_ATTR = os.environ.get("HINT_ATTR", "70-mm")
 DELAY = float(os.environ.get("REQUEST_DELAY", "0.25"))
 
-REQUIRED_ATTR = "70-mm"
+CINEMA_ID = "1060"
+CINEMA_URL = "https://www.cinema-city.pl/kina/sadyba/1060"
 
 # Interesujący nas zakres dat
 PREFERRED_START = "2026-12-29"
@@ -36,7 +36,7 @@ PREFERRED_END = "2026-12-31"
 
 PL_DAYS = ["pon", "wt", "śr", "czw", "pt", "sob", "niedz"]
 
-CINEMA_TZ = ZoneInfo("Europe/Prague")
+CINEMA_TZ = ZoneInfo("Europe/Warsaw")
 
 
 def now():
@@ -79,16 +79,6 @@ def horizon():
     ).isoformat()
 
 
-def fetch_cinemas():
-    body = api(
-        f"/cinemas/with-event/until/{horizon()}?attr=&lang={LANG}"
-    )
-
-    return {
-        c["id"]: c for c in body["cinemas"]
-    }
-
-
 def fetch_dates(cinema_id):
     time.sleep(DELAY)
 
@@ -113,31 +103,11 @@ def fetch_day(cinema_id, day):
     return films, body.get("events", [])
 
 
-def hint_cinema_ids():
-    """Wyszukuje kina oferujące projekcje 70 mm."""
-
-    if not HINT_ATTR:
-        return set()
-
-    body = api(
-        f"/cinemas/with-event/until/{horizon()}"
-        f"?attr={HINT_ATTR}&lang={LANG}"
-    )
-
-    return {
-        c["id"] for c in body["cinemas"]
-    }
-
-
 def is_target_hall(event):
-    return AUDITORIUM_PATTERN in (
-        event.get("auditorium") or ""
-    ).lower()
-
-
-def is_70mm(event):
-    return REQUIRED_ATTR in (
-        event.get("attributeIds") or []
+    hall = (event.get("auditorium") or "").lower()
+    attrs = event.get("attributeIds") or []
+    return AUDITORIUM_PATTERN in hall or any(
+        AUDITORIUM_PATTERN in str(attr).lower() for attr in attrs
     )
 
 
@@ -150,69 +120,33 @@ def is_preferred_date(event):
 def collect():
     """Wyszukuje seanse spełniające wszystkie wymagania."""
 
-    cinemas = fetch_cinemas()
-
-    dates_by_cinema = {
-        cid: fetch_dates(cid) for cid in cinemas
-    }
-
-    candidates = hint_cinema_ids() & set(cinemas)
-
-    day_cache = {}
-
-    for cid, days in dates_by_cinema.items():
-        if not days:
-            continue
-
-        probe = days[0]
-        day_cache[(cid, probe)] = fetch_day(cid, probe)
-
-        if any(
-            is_target_hall(e)
-            for e in day_cache[(cid, probe)][1]
-        ):
-            candidates.add(cid)
-
     found = {}
+    days = fetch_dates(CINEMA_ID)
+    print(f"Sadyba: liczba dni w repertuarze: {len(days)}")
 
-    for cid in sorted(candidates):
-        for day in dates_by_cinema.get(cid, []):
-
-            films, events = (
-                day_cache.get((cid, day))
-                or fetch_day(cid, day)
-            )
-
-            for e in events:
-                film = films.get(e["filmId"], {})
-
-                # Sprawdzenie nazwy filmu
-                if FILM_PATTERN not in film.get("name", "").lower():
-                    continue
-
-                # Sprawdzenie sali IMAX
-                if not is_target_hall(e):
-                    continue
-
-                # Odrzucenie projekcji innych niż 70 mm
-                if not is_70mm(e):
-                    continue
-
-                found[e["id"]] = {
-                    "id": e["id"],
-                    "film": film.get("name", e["filmId"]),
-                    "filmLink": film.get("link"),
-                    "cinema": cinemas[cid]["displayName"],
-                    "cinemaId": cid,
-                    "datetime": e["eventDateTime"],
-                    "auditorium": e.get("auditorium"),
-                    "attrs": e.get("attributeIds") or [],
-                    "booking": (
-                        "https://tickets.cinemacity.cz/order/"
-                        f"{e.get('presentationCode') or e['id']}"
-                    ),
-                    "soldOut": bool(e.get("soldOut")),
-                }
+    for day in days:
+        films, events = fetch_day(CINEMA_ID, day)
+        for e in events:
+            film = films.get(e["filmId"], {})
+            name = film.get("name", "").lower()
+            if FILM_PATTERN not in name and "dune" not in name:
+                continue
+            if not is_target_hall(e):
+                continue
+            if e["eventDateTime"] <= now().isoformat():
+                continue
+            found[str(e["id"])] = {
+                "id": e["id"],
+                "film": film.get("name", e["filmId"]),
+                "filmLink": film.get("link"),
+                "cinema": "Warszawa – Sadyba",
+                "cinemaId": CINEMA_ID,
+                "datetime": e["eventDateTime"],
+                "auditorium": e.get("auditorium"),
+                "attrs": e.get("attributeIds") or [],
+                "booking": CINEMA_URL,
+                "soldOut": bool(e.get("soldOut")),
+            }
 
     return found
 
@@ -319,7 +253,7 @@ def render(new_events, gone_events):
 
     lines = []
 
-    lines.append("# Diuna – IMAX 70 mm")
+    lines.append("# Diuna – IMAX Sadyba")
     lines.append("")
 
     lines.append(
@@ -353,7 +287,7 @@ def render(new_events, gone_events):
             lines.append("")
 
             for e in group:
-                flags = ["IMAX 70 mm"]
+                flags = ["IMAX"]
 
                 if "subbed" in e["attrs"]:
                     flags.append("napisy")
@@ -365,7 +299,7 @@ def render(new_events, gone_events):
                     flags.append("WYPRZEDANE")
 
                 else:
-                    flags.append("niewyprzedane")
+                    flags.append("brak oznaczenia jako wyprzedany")
 
                 suffix = " | ".join(flags)
 
@@ -387,7 +321,7 @@ def render(new_events, gone_events):
 
                 if e["booking"]:
                     lines.append(
-                        f"  - [Kup bilet]({e['booking']})"
+                        f"  - [Repertuar i bilety w Sadybie]({e['booking']})"
                     )
 
             lines.append("")
@@ -435,12 +369,12 @@ def render(new_events, gone_events):
     )
 
     lines.append(
-        "Strefa czasowa: Europe/Prague"
+        "Strefa czasowa: Europe/Warsaw"
     )
 
     lines.append(
         f"Filtr: {FILM_PATTERN} | "
-        f"{AUDITORIUM_PATTERN} | 70 mm"
+        f"{AUDITORIUM_PATTERN} | Sadyba"
     )
 
     return "\n".join(lines)
@@ -468,7 +402,7 @@ def title_for(new_events):
     prefix = "⭐" if preferred else "🎬"
 
     return (
-        f"{prefix} Diuna IMAX 70 mm: "
+        f"{prefix} Diuna IMAX Sadyba: "
         f"nowe seanse ({n}) | {span}"
     )
 
@@ -534,7 +468,7 @@ def main():
     known = state.get("events", {})
 
     print(
-        f"Znaleziono {len(current)} seansów IMAX 70 mm."
+        f"Znaleziono {len(current)} seansów IMAX Sadyba."
     )
 
     print(
@@ -603,7 +537,7 @@ def main():
 
     else:
         title = (
-            "🎬 Diuna IMAX 70 mm: "
+            "🎬 Diuna IMAX Sadyba: "
             "seanse usunięte z repertuaru"
         )
 
