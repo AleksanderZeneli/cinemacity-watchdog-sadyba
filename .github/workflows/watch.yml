@@ -1,5 +1,5 @@
 
-name: Cinema City - Diuna IMAX 70 mm
+name: Cinema City - Diuna IMAX Sadyba
 
 on:
   schedule:
@@ -39,9 +39,10 @@ jobs:
       - name: Sprawdzanie seansów IMAX 70 mm
         id: watch
         env:
-          FILM_PATTERN: duna
+          FILM_PATTERN: diuna
           AUDITORIUM_PATTERN: imax
           HORIZON_DAYS: "180"
+          HINT_ATTR: ""
 
         run: |
           python3 watch.py \
