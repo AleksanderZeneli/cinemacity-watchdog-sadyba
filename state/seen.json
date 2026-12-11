@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-04T08:55:35",
+  "updated": "2026-12-11T18:57:53",
   "events": {
-    "1804471": {
-      "id": "1804471",
-      "film": "Diuna (re-release)",
-      "filmLink": "https://www.cinema-city.pl/filmy/diuna-re-release/8639s2r",
-      "cinema": "Warszawa – Sadyba",
-      "cinemaId": "1060",
-      "datetime": "2026-12-11T17:20:00",
-      "auditorium": "IMAX BNP Paribas",
-      "attrs": [
-        "2d",
-        "action",
-        "adventure",
-        "first-subbed-lang-pl",
-        "imax",
-        "na",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
-      "soldOut": false
-    },
     "1804483": {
       "id": "1804483",
       "film": "Diuna: Część druga (re-release)",
@@ -38,7 +17,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804483?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1804488": {
@@ -59,7 +38,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804488?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1804490": {
@@ -78,7 +57,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804490?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1804489": {
@@ -99,7 +78,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804489?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1804491": {
@@ -118,7 +97,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804491?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1690055": {
@@ -141,7 +120,7 @@
         "special-event",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1690055?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1803693": {
@@ -163,7 +142,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1803693?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765492": {
@@ -185,7 +164,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765492?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765559": {
@@ -207,7 +186,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765559?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765592": {
@@ -229,7 +208,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765592?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765621": {
@@ -251,7 +230,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765621?lang=pl&x-cinema=1060",
       "soldOut": true
     },
     "1765688": {
@@ -273,7 +252,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765688?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765532": {
@@ -295,7 +274,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765532?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765579": {
@@ -317,7 +296,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765579?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765606": {
@@ -339,7 +318,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765606?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765676": {
@@ -361,7 +340,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765676?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1765713": {
@@ -383,7 +362,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1765713?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766136": {
@@ -405,7 +384,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766136?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766137": {
@@ -427,7 +406,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766137?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766158": {
@@ -449,7 +428,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766158?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766159": {
@@ -471,7 +450,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766159?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1804621": {
@@ -491,7 +470,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1804621?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766160": {
@@ -513,7 +492,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766160?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766161": {
@@ -535,7 +514,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766161?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766162": {
@@ -557,7 +536,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766162?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766163": {
@@ -579,7 +558,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766163?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766173": {
@@ -601,7 +580,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766173?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766175": {
@@ -623,7 +602,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766175?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766178": {
@@ -645,7 +624,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766178?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766179": {
@@ -667,7 +646,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766179?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766198": {
@@ -689,7 +668,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766198?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1766200": {
@@ -711,7 +690,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1766200?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845588": {
@@ -733,7 +712,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845588?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845591": {
@@ -755,7 +734,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845591?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845600": {
@@ -777,7 +756,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845600?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845604": {
@@ -799,7 +778,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845604?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845605": {
@@ -821,7 +800,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845605?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845616": {
@@ -843,7 +822,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845616?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845618": {
@@ -865,7 +844,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845618?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845620": {
@@ -887,7 +866,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845620?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845622": {
@@ -909,7 +888,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845622?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845624": {
@@ -931,7 +910,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845624?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845617": {
@@ -953,7 +932,7 @@
         "na",
         "sci-fi"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845617?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845619": {
@@ -975,7 +954,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845619?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845621": {
@@ -997,7 +976,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845621?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845623": {
@@ -1019,7 +998,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845623?lang=pl&x-cinema=1060",
       "soldOut": false
     },
     "1845625": {
@@ -1041,7 +1020,7 @@
         "sci-fi",
         "subbed"
       ],
-      "booking": "https://www.cinema-city.pl/kina/sadyba/1060",
+      "booking": "https://tickets.cinema-city.pl/order/1845625?lang=pl&x-cinema=1060",
       "soldOut": false
     }
   }
