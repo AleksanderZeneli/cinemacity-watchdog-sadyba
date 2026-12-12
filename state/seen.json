@@ -1,46 +1,6 @@
 {
-  "updated": "2026-12-12T06:55:12",
+  "updated": "2026-12-12T23:19:25",
   "events": {
-    "1804488": {
-      "id": "1804488",
-      "film": "Diuna (re-release)",
-      "filmLink": "https://www.cinema-city.pl/filmy/diuna-re-release/8639s2r",
-      "cinema": "Warszawa – Sadyba",
-      "cinemaId": "1060",
-      "datetime": "2026-12-12T17:20:00",
-      "auditorium": "IMAX BNP Paribas",
-      "attrs": [
-        "2d",
-        "action",
-        "adventure",
-        "first-subbed-lang-pl",
-        "imax",
-        "na",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinema-city.pl/order/1804488?lang=pl&x-cinema=1060",
-      "soldOut": false
-    },
-    "1804490": {
-      "id": "1804490",
-      "film": "Diuna: Część druga (re-release)",
-      "filmLink": "https://www.cinema-city.pl/filmy/diuna-czesc-druga-re-release/8640s2r",
-      "cinema": "Warszawa – Sadyba",
-      "cinemaId": "1060",
-      "datetime": "2026-12-12T20:50:00",
-      "auditorium": "IMAX BNP Paribas",
-      "attrs": [
-        "2d",
-        "first-subbed-lang-pl",
-        "imax",
-        "na",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinema-city.pl/order/1804490?lang=pl&x-cinema=1060",
-      "soldOut": false
-    },
     "1804489": {
       "id": "1804489",
       "film": "Diuna (re-release)",
