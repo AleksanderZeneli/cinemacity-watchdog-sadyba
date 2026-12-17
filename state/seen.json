@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-17T15:09:47",
+  "updated": "2026-12-17T17:58:08",
   "events": {
-    "1765606": {
-      "id": "1765606",
-      "film": "Diuna: Część trzecia",
-      "filmLink": "https://www.cinema-city.pl/filmy/diuna-czesc-trzecia/8105s2r",
-      "cinema": "Warszawa – Sadyba",
-      "cinemaId": "1060",
-      "datetime": "2026-12-17T16:00:00",
-      "auditorium": "IMAX BNP Paribas",
-      "attrs": [
-        "2d",
-        "action",
-        "adventure",
-        "fantasy",
-        "first-subbed-lang-pl",
-        "imax",
-        "na",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinema-city.pl/order/1765606?lang=pl&x-cinema=1060",
-      "soldOut": false
-    },
     "1765676": {
       "id": "1765676",
       "film": "Diuna: Część trzecia",
