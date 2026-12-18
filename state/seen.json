@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-18T20:40:00",
+  "updated": "2026-12-18T23:10:19",
   "events": {
-    "1804621": {
-      "id": "1804621",
-      "film": "Diuna - maraton",
-      "filmLink": "https://www.cinema-city.pl/filmy/diuna-maraton/8707s2r",
-      "cinema": "Warszawa – Sadyba",
-      "cinemaId": "1060",
-      "datetime": "2026-12-18T23:00:00",
-      "auditorium": "IMAX BNP Paribas",
-      "attrs": [
-        "2d",
-        "first-subbed-lang-pl",
-        "imax",
-        "marathon",
-        "na",
-        "sci-fi",
-        "subbed"
-      ],
-      "booking": "https://tickets.cinema-city.pl/order/1804621?lang=pl&x-cinema=1060",
-      "soldOut": false
-    },
     "1766160": {
       "id": "1766160",
       "film": "Diuna: Część trzecia",
